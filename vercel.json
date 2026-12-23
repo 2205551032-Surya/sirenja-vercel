@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "URL_APPS_SCRIPT_KAMU",
+      "destination": "https://script.google.com/macros/s/AKfycby2DRNAxba0JMmOmMuwC-KPlmY5meygwRZ7ocTh1AGylWfWDkEd5zkiFUOjr03jMNbqgA/exec",
       "permanent": false
     }
   ]
